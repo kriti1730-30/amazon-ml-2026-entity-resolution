@@ -1,0 +1,9 @@
+student_resource/
+work/
+output/
+output_reproduced/
+submissions/
+.venv/
+__pycache__/
+*.pyc
+*.zip
